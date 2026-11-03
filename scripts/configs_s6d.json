@@ -1,0 +1,12 @@
+{
+ "s6_lrg3_50": {
+  "NUM_EPOCHS": 50,
+  "LEARNING_RATE": 0.0003,
+  "LR_D": 0.0002
+ },
+ "s6_lrg4_50": {
+  "NUM_EPOCHS": 50,
+  "LEARNING_RATE": 0.0004,
+  "LR_D": 0.0002
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "s4_g2_e9999_100": {
+  "NUM_EPOCHS": 100,
+  "EMA_DECAY": 0.9999,
+  "G_STEPS": 2
+ },
+ "s4_g2_e9999_s7": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.9999,
+  "G_STEPS": 2,
+  "TRAIN_SEED": 7
+ }
+}

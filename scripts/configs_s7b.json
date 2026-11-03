@@ -1,0 +1,15 @@
+{
+ "s7_r1g01_lrg4_100": {
+  "NUM_EPOCHS": 100,
+  "R1_GAMMA": 0.1,
+  "LEARNING_RATE": 0.0004,
+  "LR_D": 0.0002
+ },
+ "s7_r1g01_lrg4_100_s7": {
+  "NUM_EPOCHS": 100,
+  "R1_GAMMA": 0.1,
+  "LEARNING_RATE": 0.0004,
+  "LR_D": 0.0002,
+  "TRAIN_SEED": 7
+ }
+}

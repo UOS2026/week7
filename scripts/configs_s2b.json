@@ -1,0 +1,12 @@
+{
+ "s1_ls0.9": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.999,
+  "REAL_LABEL": 0.9
+ },
+ "s1_norecal": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.999,
+  "BN_RECALIBRATE": false
+ }
+}

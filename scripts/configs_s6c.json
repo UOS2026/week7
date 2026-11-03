@@ -1,0 +1,10 @@
+{
+ "s6_r1g01_50": {
+  "NUM_EPOCHS": 50,
+  "R1_GAMMA": 0.1
+ },
+ "s6_r1g1_50": {
+  "NUM_EPOCHS": 50,
+  "R1_GAMMA": 1.0
+ }
+}

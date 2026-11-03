@@ -1,0 +1,15 @@
+{
+ "s3_g2_dcgan_e9999_50": {
+  "NUM_EPOCHS": 50,
+  "EMA_DECAY": 0.9999,
+  "G_STEPS": 2,
+  "WEIGHT_INIT": "dcgan"
+ },
+ "s3_g2_dcgan_e9999_hflip_50": {
+  "NUM_EPOCHS": 50,
+  "EMA_DECAY": 0.9999,
+  "G_STEPS": 2,
+  "WEIGHT_INIT": "dcgan",
+  "AUG_HFLIP": true
+ }
+}

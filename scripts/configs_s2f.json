@@ -1,0 +1,13 @@
+{
+ "s2_lrD1e-4": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.999,
+  "LR_D": 0.0001
+ },
+ "s2_g2_lrD1e-4": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.999,
+  "G_STEPS": 2,
+  "LR_D": 0.0001
+ }
+}

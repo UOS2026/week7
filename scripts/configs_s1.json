@@ -1,0 +1,14 @@
+{
+  "s1_base":      {"NUM_EPOCHS": 25, "EMA_DECAY": 0.999},
+  "s1_dcgan":     {"NUM_EPOCHS": 25, "EMA_DECAY": 0.999, "WEIGHT_INIT": "dcgan"},
+  "s1_ttur":      {"NUM_EPOCHS": 25, "EMA_DECAY": 0.999, "LEARNING_RATE": 0.0001, "LR_D": 0.0004},
+  "s1_lr1e-4":    {"NUM_EPOCHS": 25, "EMA_DECAY": 0.999, "LEARNING_RATE": 0.0001},
+  "s1_bs64":      {"NUM_EPOCHS": 25, "EMA_DECAY": 0.999, "BATCH_SIZE": 64},
+  "s1_bs256":     {"NUM_EPOCHS": 25, "EMA_DECAY": 0.999, "BATCH_SIZE": 256},
+  "s1_hflip":     {"NUM_EPOCHS": 25, "EMA_DECAY": 0.999, "AUG_HFLIP": true},
+  "s1_ls0.9":     {"NUM_EPOCHS": 25, "EMA_DECAY": 0.999, "REAL_LABEL": 0.9},
+  "s1_lsgan":     {"NUM_EPOCHS": 25, "EMA_DECAY": 0.999, "LOSS": "lsgan"},
+  "s1_g2":        {"NUM_EPOCHS": 25, "EMA_DECAY": 0.999, "G_STEPS": 2},
+  "s1_linear":    {"NUM_EPOCHS": 25, "EMA_DECAY": 0.999, "LR_SCHEDULE": "linear", "LR_DECAY_EPOCHS": 12},
+  "s1_norecal":   {"NUM_EPOCHS": 25, "EMA_DECAY": 0.999, "BN_RECALIBRATE": false}
+}

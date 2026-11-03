@@ -1,0 +1,4 @@
+{
+ "smoke_s6_aug_r1": {"NUM_EPOCHS": 2, "STEPS_PER_EPOCH_LIMIT": 300, "DIFF_AUG": "color,translation,cutout", "R1_GAMMA": 1.0},
+ "smoke_s6_base": {"NUM_EPOCHS": 2, "STEPS_PER_EPOCH_LIMIT": 300}
+}

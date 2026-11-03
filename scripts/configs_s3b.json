@@ -1,0 +1,15 @@
+{
+ "s3_g2_dcgan_bs64_e9999": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.9999,
+  "G_STEPS": 2,
+  "WEIGHT_INIT": "dcgan",
+  "BATCH_SIZE": 64
+ },
+ "s3_g2_dcgan_e9995": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.9995,
+  "G_STEPS": 2,
+  "WEIGHT_INIT": "dcgan"
+ }
+}

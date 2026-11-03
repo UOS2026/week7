@@ -1,0 +1,10 @@
+{
+ "s6_ctr_50": {
+  "NUM_EPOCHS": 50,
+  "DIFF_AUG": "color,translation"
+ },
+ "s6_ctrcut_50": {
+  "NUM_EPOCHS": 50,
+  "DIFF_AUG": "color,translation,cutout"
+ }
+}

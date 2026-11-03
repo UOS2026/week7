@@ -1,0 +1,15 @@
+{
+ "s2_g2_50": {
+  "NUM_EPOCHS": 50,
+  "EMA_DECAY": 0.999,
+  "G_STEPS": 2
+ },
+ "s2_g2_lin_hflip_50": {
+  "NUM_EPOCHS": 50,
+  "EMA_DECAY": 0.999,
+  "G_STEPS": 2,
+  "AUG_HFLIP": true,
+  "LR_SCHEDULE": "linear",
+  "LR_DECAY_EPOCHS": 25
+ }
+}

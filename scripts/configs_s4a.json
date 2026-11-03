@@ -1,0 +1,13 @@
+{
+ "s4_g2_e9999_50": {
+  "NUM_EPOCHS": 50,
+  "EMA_DECAY": 0.9999,
+  "G_STEPS": 2
+ },
+ "s4_g2_bs64_e9999_50": {
+  "NUM_EPOCHS": 50,
+  "EMA_DECAY": 0.9999,
+  "G_STEPS": 2,
+  "BATCH_SIZE": 64
+ }
+}

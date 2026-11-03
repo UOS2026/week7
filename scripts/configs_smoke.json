@@ -1,0 +1,3 @@
+{
+  "smoke": {"NUM_EPOCHS": 2, "STEPS_PER_EPOCH_LIMIT": 60, "EMA_DECAY": 0.999, "SELECT": "best", "AUG_HFLIP": true}
+}

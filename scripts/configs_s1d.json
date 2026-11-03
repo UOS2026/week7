@@ -1,0 +1,18 @@
+{
+ "s1_g2": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.999,
+  "G_STEPS": 2
+ },
+ "s1_linear": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.999,
+  "LR_SCHEDULE": "linear",
+  "LR_DECAY_EPOCHS": 12
+ },
+ "s1_norecal": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.999,
+  "BN_RECALIBRATE": false
+ }
+}

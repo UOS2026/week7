@@ -1,0 +1,3 @@
+### 4.1b Validation FID for Monitoring (added)
+
+Training settings and the training length are chosen with a **validation FID** that never touches the final evaluation: 5,000 real training faces that are **not** in the FINAL FID reference subset (`FID_SEED = 42`) and 5,000 fixed latent vectors from a different seed (`VAL_FID_SEED = 2026`). Everything else follows the final protocol: TorchMetrics `FrechetInceptionDistance(feature=2048)`, `uint8` RGB inputs, eval-mode Generator. The only difference is speed: the Inception network runs in float32 (the final cell's `set_dtype(torch.float64)` also runs it in float64), while the feature statistics are still accumulated in float64. The FINAL FID cell is run once, after all training.

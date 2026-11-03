@@ -1,0 +1,12 @@
+{
+ "s1_dcgan": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.999,
+  "WEIGHT_INIT": "dcgan"
+ },
+ "s1_bs64": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.999,
+  "BATCH_SIZE": 64
+ }
+}

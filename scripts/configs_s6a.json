@@ -1,0 +1,9 @@
+{
+ "s6_base_50": {
+  "NUM_EPOCHS": 50
+ },
+ "s6_tr_50": {
+  "NUM_EPOCHS": 50,
+  "DIFF_AUG": "translation"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "s5_g2_e9999_hflip_50": {
+  "NUM_EPOCHS": 50,
+  "EMA_DECAY": 0.9999,
+  "G_STEPS": 2,
+  "AUG_HFLIP": true
+ },
+ "s5_g2_dcgan_e9999_hflip_50_s7": {
+  "NUM_EPOCHS": 50,
+  "EMA_DECAY": 0.9999,
+  "G_STEPS": 2,
+  "AUG_HFLIP": true,
+  "WEIGHT_INIT": "dcgan",
+  "TRAIN_SEED": 7
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "s1_base": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.999
+ },
+ "s1_dcgan": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.999,
+  "WEIGHT_INIT": "dcgan"
+ },
+ "s1_ttur": {
+  "NUM_EPOCHS": 25,
+  "EMA_DECAY": 0.999,
+  "LEARNING_RATE": 0.0001,
+  "LR_D": 0.0004
+ }
+}
